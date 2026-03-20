@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Your custom EV Bunk color palette */
+  --color-ev-dark: #02353C;
+  --color-ev-green: #449342;
+  --color-ev-emerald: #2EAF7D;
+  --color-ev-cyan: #3FDEC9;
+  --color-ev-mint: #CFFBEC;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Your custom gradient for the main headings */
+  --background-image-heading-gradient: linear-gradient(135deg, #ff7eb3 0%, #a881fa 50%, #80c7ff 100%);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--color-ev-mint); /* Sets the default background */
+}
+
+/* This forces the pointer cursor on ALL buttons and links website-wide */
+button, 
+a, 
+input[type="submit"], 
+[role="button"] {
+  cursor: pointer !important;
 }
